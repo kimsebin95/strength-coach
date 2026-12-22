@@ -5,6 +5,8 @@ A training app that runs in the browser and works offline once it is on the home
 - iPhone: open the page in Safari, tap Share, then Add to Home Screen.
 - Android: open the page in Chrome, then tap Install the app.
 
+Languages: English, Korean, Dutch, German, Spanish, French, Italian, Chinese and Japanese. The app follows the phone's language. Change it in Progress, Settings, Language. The texts are in [lang](lang), one file per language.
+
 ## Your body
 
 Body, Your body: measure your bone lengths and how far your joints move, with the phone's tilt sensor, the camera or by typing. The squat, deadlift, bench press and overhead press lessons then use your build. In a barbell squat lesson you can also check a video of your set. Pictures and video are read on the phone and never sent.
