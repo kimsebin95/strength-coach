@@ -1,0 +1,58 @@
+name: Garmin
+on:
+  schedule:
+    - cron: "17 5,8,17 * * *"
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "Code from Garmin (only if it sent you one)"
+        required: false
+      days:
+        description: "Days to read"
+        default: "30"
+permissions:
+  contents: write
+concurrency: garmin
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SYNC_KEY: ${{ secrets.SYNC_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - if: env.SYNC_KEY == ''
+        run: echo "Garmin is not set up. Nothing to do."
+      - if: env.SYNC_KEY != ''
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: env.SYNC_KEY != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: state
+          key: garmin-${{ github.run_id }}
+          restore-keys: garmin-
+      - if: env.SYNC_KEY != ''
+        run: |
+          pip install -q garminconnect==0.3.22 cryptography
+          mkdir -p out
+          git fetch -q origin data && git show FETCH_HEAD:garmin.bin > out/garmin.bin || rm -f out/garmin.bin
+      - id: read
+        if: env.SYNC_KEY != ''
+        env:
+          GARMIN_EMAIL: ${{ secrets.GARMIN_EMAIL }}
+          GARMIN_PASSWORD: ${{ secrets.GARMIN_PASSWORD }}
+          MFA_CODE: ${{ inputs.code }}
+          DAYS: ${{ inputs.days || '5' }}
+        run: python sync/garmin.py
+      - if: env.SYNC_KEY != ''
+        uses: actions/cache/save@v4
+        with:
+          path: state
+          key: garmin-${{ github.run_id }}
+      - if: env.SYNC_KEY != '' && steps.read.outputs.wait != '1'
+        run: |
+          cd out && git init -q -b data && git add garmin.bin
+          git -c user.name=sync -c user.email=sync@users.noreply.github.com commit -qm "Encrypted health data"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' '${{ github.token }}' | base64 -w0)" push -qf "https://github.com/${{ github.repository }}" data
