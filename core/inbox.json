@@ -1,1 +1,154 @@
-{"at":"","items":[],"seen":[]}
+{
+ "at": "2026-12-22",
+ "items": [
+  {
+   "id": "43066902",
+   "title": "How Effective is Stretching for Injury Prevention? A Large-Scale Systematic Review with Meta-analysis",
+   "journal": "Sports Med",
+   "date": "2026 Nov 21",
+   "type": "Journal Article, Systematic Review",
+   "topic": "Mobility and stretching",
+   "rules": [
+    "mobility.strength",
+    "mobility.stretch",
+    "ankle.test"
+   ],
+   "big": true
+  },
+  {
+   "id": "43200311",
+   "title": "Effects of passive and active myofascial techniques on pain, range of motion, and fatigue perception in athlete recovery: A systematic review and meta-analysis",
+   "journal": "J Bodyw Mov Ther",
+   "date": "2026 Oct",
+   "type": "Journal Article, Systematic Review, Meta-Analysis, Review",
+   "topic": "Mobility and stretching",
+   "rules": [
+    "mobility.strength",
+    "mobility.stretch",
+    "ankle.test"
+   ],
+   "big": true
+  },
+  {
+   "id": "43105410",
+   "title": "Acute and chronic remote flexibility effects following stretching, foam rolling and manual techniques on the posterior myofascial chain - a systematic review with meta-analysis",
+   "journal": "Front Physiol",
+   "date": "2026",
+   "type": "Journal Article, Systematic Review",
+   "topic": "Mobility and stretching",
+   "rules": [
+    "mobility.strength",
+    "mobility.stretch",
+    "ankle.test"
+   ],
+   "big": true
+  },
+  {
+   "id": "43198393",
+   "title": "A Novel Biofeedback Intervention Improves and Retains Squat Symmetry following Anterior Cruciate Ligament Reconstruction: A Secondary Analysis of a Randomized Controlled Trial",
+   "journal": "J Biomech",
+   "date": "2027 Jan",
+   "type": "Journal Article, Randomized Controlled Trial",
+   "topic": "Squat technique and body build",
+   "rules": [
+    "squat.depth.limits",
+    "squat.proportions",
+    "squat.stance",
+    "squat.heel",
+    "squat.bar"
+   ],
+   "big": false
+  },
+  {
+   "id": "43224545",
+   "title": "Effects of anterior-posterior center of pressure position on knee and hip joint biomechanics, external load variables, and muscle activation during the conventional deadlift",
+   "journal": "BMC Sports Sci Med Rehabil",
+   "date": "2026 Sep 30",
+   "type": "Journal Article",
+   "topic": "Deadlift technique",
+   "rules": [
+    "deadlift.style"
+   ],
+   "big": false
+  },
+  {
+   "id": "43083339",
+   "title": "Beyond Exercise Labels: A Critical Review of Constraint- and Phase-Dependent Biomechanics in Squat and Deadlift Variations",
+   "journal": "Sports (Basel)",
+   "date": "2026 Oct 22",
+   "type": "Journal Article, Review",
+   "topic": "Deadlift technique",
+   "rules": [
+    "deadlift.style"
+   ],
+   "big": false
+  },
+  {
+   "id": "43117932",
+   "title": "Comparing Sumo and Conventional Deadlift Techniques in Competitive Powerlifters: Insights From International Powerlifting Federation World Championships",
+   "journal": "J Strength Cond Res",
+   "date": "2026 Dec 1",
+   "type": "Journal Article",
+   "topic": "Deadlift technique",
+   "rules": [
+    "deadlift.style"
+   ],
+   "big": false
+  },
+  {
+   "id": "43177023",
+   "title": "Validation of View-Specific Markerless Motion Analysis for Lower-Extremity Kinematics After Anterior Cruciate Ligament Reconstruction",
+   "journal": "Sensors (Basel)",
+   "date": "2026 Nov 25",
+   "type": "Journal Article",
+   "topic": "Phone cameras and movement",
+   "rules": [
+    "camera.error"
+   ],
+   "big": false
+  },
+  {
+   "id": "43092819",
+   "title": "Smartphone-Based Markerless Motion Capture for Lower-Limb Biomechanical Assessment in Sport and Rehabilitation: A Scoping Review of Tool Diversity and Validation Practice",
+   "journal": "Sensors (Basel)",
+   "date": "2026 Nov 20",
+   "type": "Journal Article, Scoping Review",
+   "topic": "Phone cameras and movement",
+   "rules": [
+    "camera.error"
+   ],
+   "big": false
+  },
+  {
+   "id": "43194016",
+   "title": "Markerless motion capture-based machine learning models for low back pain classification: a proof of concept investigation",
+   "journal": "BMC Musculoskelet Disord",
+   "date": "2026 Sep 22",
+   "type": "Journal Article",
+   "topic": "Phone cameras and movement",
+   "rules": [
+    "camera.error"
+   ],
+   "big": false
+  }
+ ],
+ "seen": [
+  "31333763",
+  "28538320",
+  "11404665",
+  "28570490",
+  "10912892",
+  "33917036",
+  "37301370",
+  "43198393",
+  "43224545",
+  "43083339",
+  "43117932",
+  "43066902",
+  "43200311",
+  "43105410",
+  "43177023",
+  "43092819",
+  "43194016"
+ ]
+}
