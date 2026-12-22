@@ -1,0 +1,2 @@
+MediaPipe Tasks Vision 1.5.0 (Apache License 2.0, Google).
+Changed here: the usage logging call in vision_bundle.mjs was removed, so nothing is sent off the device.

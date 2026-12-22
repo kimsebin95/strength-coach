@@ -5,6 +5,16 @@ A training app that runs in the browser and works offline once it is on the home
 - iPhone: open the page in Safari, tap Share, then Add to Home Screen.
 - Android: open the page in Chrome, then tap Install the app.
 
+## Your body
+
+Body, Your body: measure your bone lengths and how far your joints move, with the phone's tilt sensor, the camera or by typing. The squat, deadlift, bench press and overhead press lessons then use your build. In a barbell squat lesson you can also check a video of your set. Pictures and video are read on the phone and never sent.
+
+Camera angles are several degrees off, so small differences mean nothing. This is training advice, not a medical check.
+
+The rules, their sources and how strong the evidence is are in [core](core). Every Monday `.github/workflows/research.yml` looks for new papers and lists them in the app under Settings, The science. A new paper never changes a rule by itself.
+
+## Your data
+
 Training data stays on the phone. If you turn on Claude in Settings, your questions, photos and a training summary go to Anthropic with your own API key. The key stays on the phone.
 
 ## Garmin

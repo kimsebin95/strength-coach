@@ -1,0 +1,27 @@
+name: New research
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node core/test.js
+      - run: node research/find.mjs
+      - run: |
+          git add core/inbox.json
+          git diff --cached --quiet && exit 0
+          git -c user.name=research -c user.email=research@users.noreply.github.com commit -qm "New papers to check"
+          git push -q
+          gh api -X POST repos/$GITHUB_REPOSITORY/pages/builds || true
+        env:
+          GH_TOKEN: ${{ github.token }}
